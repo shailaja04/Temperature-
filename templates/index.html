@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>Temperature Converter</h1>
+
+    <form id="tempForm">
+        <input type="text" id="temperature" placeholder="Enter temperature" required>
+        <select id="conversion">
+            <option value="c_to_f">Celsius to Fahrenheit</option>
+            <option value="f_to_c">Fahrenheit to Celsius</option>
+            <option value="c_to_k">Celsius to Kelvin</option>
+            <option value="k_to_c">Kelvin to Celsius</option>
+        </select>
+        <br>
+        <button type="submit">Convert</button>
+    </form>
+
+    <div id="result" class="result"></div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
